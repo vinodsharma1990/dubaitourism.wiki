@@ -20,7 +20,7 @@ Ramadan is a time for prayer and celebrations of the Iftar, where people togethe
 **Enjoy a stroll at the Miracle Garden**
 
 You will not believe that the world’s largest natural flower garden is flourishing in the desert? Well, Dubai has a habit to turn impossible to possible and that is “Miracle Garden”. A home to 45 million flowers certainly took your breath away! Beautifully created lawns, impressively shaped flowers with multiple colors make your mind blow. This natural garden in the desert is a scene for sure!
-[ Plan to Visit - [Best Dubai Holiday Packages](http://www.arvholidays.in/dubai-tour-packages.html) ]
+[ Plan to Visit - [Best Dubai Holiday Packages From India ](http://www.arvholidays.in/dubai-tour-packages.html) ]
 
  **Jump Off from a Plane to see Dubai**
 
